@@ -1,5 +1,9 @@
 package com.example.demo.entity;
 
+import java.time.LocalDate;
+
+import com.example.demo.model.Role;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -25,7 +29,7 @@ public class User {
     private Long id;
 
     @Column (nullable = false, length = 20)
-    private String role;
+    private Role role;
 
     @Column (nullable = false, length = 100)
     private String name;
@@ -35,5 +39,21 @@ public class User {
 
     @Column (nullable = false, length = 255)
     private String passwordHash;
+
+    private int streak;
+
+    private int level;
+
+    private LocalDate last_activity_date;
+
+    private String photo;
+
+    private String banner;
+
+    private String stripe_customer_id;
+
+    private LocalDate created_at;
+
+    private String status;
 
 }
