@@ -2,10 +2,12 @@ package com.example.demo.entity;
 
 import java.time.LocalDate;
 
-import com.example.demo.model.Role;
+import com.example.demo.model.enums.UserRole;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -28,8 +30,9 @@ public class User {
     @GeneratedValue (strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Enumerated (EnumType.STRING)
     @Column (nullable = false, length = 20)
-    private Role role;
+    private UserRole role;
 
     @Column (nullable = false, length = 100)
     private String name;
@@ -40,20 +43,23 @@ public class User {
     @Column (nullable = false, length = 255)
     private String passwordHash;
 
+    @Column (nullable = false, precision = 4)
     private int streak;
 
+    @Column (nullable = false, precision = 3)
     private int level;
 
+    @Column (nullable = false)
     private LocalDate last_activity_date;
 
     private String photo;
 
     private String banner;
 
-    private String stripe_customer_id;
+    @Column (nullable = false)
+    private LocalDate createdAt;
 
-    private LocalDate created_at;
-
+    @Column (nullable = false, length = 10)
     private String status;
 
 }
