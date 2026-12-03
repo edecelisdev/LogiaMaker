@@ -9,9 +9,12 @@ import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.EnumType;
 import jakarta.persistence.Enumerated;
+import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -36,6 +39,7 @@ public class Course {
     private CourseVisibility visibility;
 
     @Enumerated (EnumType.STRING)
+    @Column (length = 10)
     private CourseStatus status;
 
     @Column (length = 7, nullable = false)
@@ -50,7 +54,13 @@ public class Course {
     @Column (unique = true, nullable = false, length = 64)
     private String shareToken;
 
+    @Column (nullable = false)
     private LocalDate createdAt;
 
+    @Column (nullable = false)
     private LocalDate updatedAt;
+
+    @ManyToOne (fetch = FetchType.LAZY)
+    @JoinColumn (name = "creator_id", nullable = false)
+    private User creator;
 }
