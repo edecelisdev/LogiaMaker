@@ -21,14 +21,14 @@ import lombok.Setter;
 
 @Entity 
 @Table (
-    name = "unit",
+    name = "units",
     uniqueConstraints = {
         @UniqueConstraint(
-            name = "uk_unit_course_title",
+            name = "uk_units_course_title",
             columnNames = {"course_id", "title"}
         ),
         @UniqueConstraint(
-            name = "uk_unit_course_position",
+            name = "uk_units_course_position",
             columnNames = {"course_id", "position"}
         )
     }

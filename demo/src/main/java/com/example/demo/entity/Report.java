@@ -20,7 +20,7 @@ import lombok.AllArgsConstructor;
 import lombok.NoArgsConstructor;
 
 @Entity 
-@Table (name = "report")
+@Table (name = "reports")
 @Getter 
 @Setter 
 @NoArgsConstructor

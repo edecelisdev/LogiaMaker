@@ -29,7 +29,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 @Entity 
-@Table (name = "course")
+@Table (name = "courses")
 @Getter 
 @Setter 
 @NoArgsConstructor 
@@ -80,10 +80,10 @@ public class Course {
     private User creator;
 
     // Uno a Muchos: un curso tiene muchas unidades (si se borra el curso se borran sus unidades)
-    @OneToMany (mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
+    @OneToMany (mappedBy = "courses", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Unit> units = new ArrayList<>();
 
     // Uno a Muchos: un curso recibe muchos reportes (si se borra el curso se borran sus reportes)
-    @OneToMany (mappedBy = "course", cascade = CascadeType.REMOVE)
+    @OneToMany (mappedBy = "courses", cascade = CascadeType.REMOVE)
     private List<Report> reports = new ArrayList<>();
 }
