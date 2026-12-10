@@ -14,8 +14,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.example.demo.dto.UserRequestDTO;
-import com.example.demo.dto.UserResponseDTO;
+import com.example.demo.dto.user.UserRequestDTO;
+import com.example.demo.dto.user.UserResponseDTO;
 import com.example.demo.service.UserService;
 
 import jakarta.validation.Valid;

@@ -1,4 +1,4 @@
-package com.example.demo.dto;
+package com.example.demo.dto.course;
 
 import java.time.LocalDate;
 

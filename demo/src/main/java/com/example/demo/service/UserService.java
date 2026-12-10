@@ -10,9 +10,9 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.example.demo.dto.RegisterRequestDTO;
-import com.example.demo.dto.UserRequestDTO;
-import com.example.demo.dto.UserResponseDTO;
+import com.example.demo.dto.user.RegisterRequestDTO;
+import com.example.demo.dto.user.UserRequestDTO;
+import com.example.demo.dto.user.UserResponseDTO;
 import com.example.demo.entity.Report;
 import com.example.demo.entity.User;
 import com.example.demo.exception.BadRequestException;

@@ -8,9 +8,9 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.example.demo.dto.ReportRequestDTO;
-import com.example.demo.dto.ReportResponseDTO;
-import com.example.demo.dto.ReportUpdateDTO;
+import com.example.demo.dto.report.ReportRequestDTO;
+import com.example.demo.dto.report.ReportResponseDTO;
+import com.example.demo.dto.report.ReportUpdateDTO;
 import com.example.demo.entity.Course;
 import com.example.demo.entity.Report;
 import com.example.demo.entity.User;

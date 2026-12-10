@@ -1,4 +1,4 @@
-package com.example.demo.dto;
+package com.example.demo.dto.unit;
 
 public record UnitResponseDTO(
     Long id,

@@ -8,8 +8,8 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.example.demo.dto.UnitRequestDTO;
-import com.example.demo.dto.UnitResponseDTO;
+import com.example.demo.dto.unit.UnitRequestDTO;
+import com.example.demo.dto.unit.UnitResponseDTO;
 import com.example.demo.entity.Course;
 import com.example.demo.entity.Unit;
 import com.example.demo.exception.BadRequestException;

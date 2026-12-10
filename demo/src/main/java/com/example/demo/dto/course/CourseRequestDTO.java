@@ -1,4 +1,4 @@
-package com.example.demo.dto;
+package com.example.demo.dto.course;
 
 import com.example.demo.model.enums.CourseStatus;
 import com.example.demo.model.enums.CourseVisibility;

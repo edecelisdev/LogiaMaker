@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.example.demo.dto.LoginRequestDTO;
 import com.example.demo.dto.RefreshRequestDTO;
-import com.example.demo.dto.RegisterRequestDTO;
-import com.example.demo.dto.UserResponseDTO;
+import com.example.demo.dto.user.RegisterRequestDTO;
+import com.example.demo.dto.user.UserResponseDTO;
 import com.example.demo.entity.User;
 import com.example.demo.service.JwtService;
 import com.example.demo.service.RefreshTokenService;
