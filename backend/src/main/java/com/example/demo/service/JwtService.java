@@ -3,8 +3,6 @@ package com.example.demo.service;
 import java.util.Date;
 
 import javax.crypto.SecretKey;
-
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 import io.jsonwebtoken.Jwts;
@@ -14,11 +12,7 @@ import io.jsonwebtoken.security.Keys;
 
 @Service
 public class JwtService {
-
-    @Value("${jwt.secret}")
     private String secret;
-
-    @Value("${jwt.expiration}")
     private long expiracion;
 
     private SecretKey getKey() {
